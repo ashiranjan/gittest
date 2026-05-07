@@ -1,0 +1,5 @@
+stashed development example
+2nd commit stash
+
+another commit
+gkkk
