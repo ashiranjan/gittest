@@ -1,3 +1,4 @@
     First File
     branch testing committing
     rebase changes main branch
+    git diff checker
